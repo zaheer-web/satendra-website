@@ -110,7 +110,7 @@ function ProfileDetails() {
               <div className="flex gap-3">
                 <span className="w-2 h-2 rounded-full bg-orange-600 mt-2 shrink-0"></span>
                 <p className="text-sm font-semibold text-gray-800">
-                  LL.B.
+                  LLB.
                 </p>
               </div>
 
