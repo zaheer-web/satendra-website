@@ -32,17 +32,10 @@ const FacebookIcon = () => (
   </svg>
 );
 
-// X Icon
+// Twitter / X Icon
 const XIcon = () => (
   <svg viewBox="0 0 24 24" fill="currentColor" className="w-5 h-5">
     <path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3l-4.9-7.5L5.5 22H2.3l7.3-8.4L1.8 2h6.4l4.4 6.9L18.9 2Zm-1.1 18h1.7L7.3 3.9H5.5L17.8 20Z" />
-  </svg>
-);
-
-// YouTube Icon
-const YoutubeIcon = () => (
-  <svg viewBox="0 0 24 24" fill="currentColor" className="w-5 h-5">
-    <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.3 3.6-6.3 3.6Z" />
   </svg>
 );
 
@@ -52,7 +45,6 @@ function Header() {
 
       {/* MAIN HEADER */}
       <div className="bg-white">
-
         <div className="max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-10">
 
           <div className="min-h-[82px] flex items-center justify-between gap-4">
@@ -77,7 +69,6 @@ function Header() {
                 </p>
 
               </div>
-
             </div>
 
             {/* DESIGNATION */}
@@ -92,7 +83,6 @@ function Header() {
                 <div className="w-12 h-[2px] bg-orange-500 mx-auto mt-2 rounded-full" />
 
               </div>
-
             </div>
 
             {/* RIGHT SIDE */}
@@ -101,38 +91,40 @@ function Header() {
               {/* SOCIAL ICONS */}
               <div className="hidden sm:flex items-center gap-2">
 
+                {/* Instagram */}
                 <a
                   href="https://www.instagram.com/satenderawana/?hl=en"
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="Instagram"
+                  title="Instagram"
                   className="w-9 h-9 rounded-full bg-gradient-to-tr from-yellow-400 via-pink-500 to-purple-600 text-white flex items-center justify-center hover:-translate-y-1 hover:shadow-md transition-all duration-300"
                 >
                   <InstagramIcon />
                 </a>
 
+                {/* Facebook */}
                 <a
-                  href="#"
+                  href="https://www.facebook.com/2SatenderAwana"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   aria-label="Facebook"
+                  title="Facebook"
                   className="w-9 h-9 rounded-full bg-blue-600 text-white flex items-center justify-center hover:-translate-y-1 hover:shadow-md transition-all duration-300"
                 >
                   <FacebookIcon />
                 </a>
 
+                {/* Twitter / X */}
                 <a
-                  href="#"
-                  aria-label="X"
+                  href="https://x.com/satender_awana"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Twitter X"
+                  title="Twitter / X"
                   className="w-9 h-9 rounded-full bg-gray-900 text-white flex items-center justify-center hover:-translate-y-1 hover:shadow-md transition-all duration-300"
                 >
                   <XIcon />
-                </a>
-
-                <a
-                  href="#"
-                  aria-label="YouTube"
-                  className="w-9 h-9 rounded-full bg-red-600 text-white flex items-center justify-center hover:-translate-y-1 hover:shadow-md transition-all duration-300"
-                >
-                  <YoutubeIcon />
                 </a>
 
               </div>
@@ -147,11 +139,8 @@ function Header() {
               </a>
 
             </div>
-
           </div>
-
         </div>
-
       </div>
 
       {/* BOTTOM REVERSED FILLED WAVE */}
@@ -163,7 +152,7 @@ function Header() {
           className="absolute inset-0 w-full h-full"
         >
 
-          {/* Orange Filled Wave - Above Curve */}
+          {/* Orange Filled Wave */}
           <path
             d="
               M0 25
@@ -177,7 +166,7 @@ function Header() {
             fill="#f05a0a"
           />
 
-          {/* White Curved Layer */}
+          {/* White Accent */}
           <path
             d="
               M0 19
@@ -217,7 +206,6 @@ function Header() {
           />
 
         </svg>
-
       </div>
 
     </header>

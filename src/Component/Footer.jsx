@@ -1,4 +1,3 @@
-
 import React from "react";
 
 import {
@@ -40,17 +39,10 @@ const FacebookIcon = () => (
   </svg>
 );
 
-// X Icon
+// Twitter / X Icon
 const XIcon = () => (
   <svg viewBox="0 0 24 24" fill="currentColor" className="w-5 h-5">
     <path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3l-4.9-7.5L5.5 22H2.3l7.3-8.4L1.8 2h6.4l4.4 6.9L18.9 2Zm-1.1 18h1.7L7.3 3.9H5.5L17.8 20Z" />
-  </svg>
-);
-
-// YouTube Icon
-const YoutubeIcon = () => (
-  <svg viewBox="0 0 24 24" fill="currentColor" className="w-5 h-5">
-    <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.3 3.6-6.3 3.6Z" />
   </svg>
 );
 
@@ -60,7 +52,6 @@ function Footer() {
 
       {/* Premium Wave Top Border */}
       <div className="relative w-full h-[90px] sm:h-[120px] -mb-1 overflow-hidden">
-
         <svg
           viewBox="0 0 1440 150"
           preserveAspectRatio="none"
@@ -121,7 +112,7 @@ function Footer() {
                 </div>
 
                 <div>
-                  <h2 className="text-2xl sm:text-3xl font-extrabold leading-tight">
+                  <h2 className="text-2xl sm:text-3xl font-medium leading-tight">
                     सतेंद्र अवाना
                   </h2>
 
@@ -146,7 +137,7 @@ function Footer() {
             {/* Contact Information */}
             <div className="lg:border-l border-white/20 lg:pl-8">
 
-              <h3 className="text-lg font-extrabold mb-6 flex items-center gap-2">
+              <h3 className="text-lg font-medium mb-6 flex items-center gap-2">
                 संपर्क करें
                 <span className="w-8 h-[2px] bg-white/70 rounded-full" />
               </h3>
@@ -166,7 +157,7 @@ function Footer() {
                       फोन नंबर
                     </p>
 
-                    <p className="text-sm font-semibold group-hover:text-yellow-200 transition">
+                    <p className="text-sm font-medium group-hover:text-yellow-200 transition">
                       +91 9718800830
                     </p>
                   </div>
@@ -185,7 +176,7 @@ function Footer() {
                       ईमेल एड्रेस
                     </p>
 
-                    <p className="text-sm font-semibold break-all group-hover:text-yellow-200 transition">
+                    <p className="text-sm font-medium break-all group-hover:text-yellow-200 transition">
                       satendraawanabjp@gmail.com
                     </p>
                   </div>
@@ -197,7 +188,7 @@ function Footer() {
             {/* Address */}
             <div className="lg:border-l border-white/20 lg:pl-8">
 
-              <h3 className="text-lg font-extrabold mb-6 flex items-center gap-2">
+              <h3 className="text-lg font-medium mb-6 flex items-center gap-2">
                 हमारा पता
                 <span className="w-8 h-[2px] bg-white/70 rounded-full" />
               </h3>
@@ -226,7 +217,7 @@ function Footer() {
                 href="https://www.google.com/maps/search/?api=1&query=Gulistanpur+Tilapta+Chowk+Dadri+Uttar+Pradesh+201310"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 text-xs font-bold text-yellow-200 mt-6 hover:text-white transition"
+                className="inline-flex items-center gap-2 text-xs font-medium text-yellow-200 mt-6 hover:text-white transition"
               >
                 Google Maps पर देखें
                 <ArrowUpRight size={15} />
@@ -237,7 +228,7 @@ function Footer() {
             {/* Social Media */}
             <div className="lg:border-l border-white/20 lg:pl-8">
 
-              <h3 className="text-lg font-extrabold mb-3">
+              <h3 className="text-lg font-medium mb-3">
                 सोशल मीडिया से जुड़ें
               </h3>
 
@@ -253,6 +244,7 @@ function Footer() {
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="Instagram"
+                  title="Instagram"
                   className="w-11 h-11 rounded-xl bg-white text-pink-600 flex items-center justify-center hover:-translate-y-2 hover:shadow-xl transition-all duration-300"
                 >
                   <InstagramIcon />
@@ -260,29 +252,26 @@ function Footer() {
 
                 {/* Facebook */}
                 <a
-                  href="#"
+                  href="https://www.facebook.com/2SatenderAwana"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   aria-label="Facebook"
+                  title="Facebook"
                   className="w-11 h-11 rounded-xl bg-white text-blue-600 flex items-center justify-center hover:-translate-y-2 hover:shadow-xl transition-all duration-300"
                 >
                   <FacebookIcon />
                 </a>
 
-                {/* X */}
+                {/* Twitter / X */}
                 <a
-                  href="#"
-                  aria-label="X"
+                  href="https://x.com/satender_awana"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Twitter X"
+                  title="Twitter / X"
                   className="w-11 h-11 rounded-xl bg-white text-black flex items-center justify-center hover:-translate-y-2 hover:shadow-xl transition-all duration-300"
                 >
                   <XIcon />
-                </a>
-
-                {/* YouTube */}
-                <a
-                  href="#"
-                  aria-label="YouTube"
-                  className="w-11 h-11 rounded-xl bg-white text-red-600 flex items-center justify-center hover:-translate-y-2 hover:shadow-xl transition-all duration-300"
-                >
-                  <YoutubeIcon />
                 </a>
 
               </div>
