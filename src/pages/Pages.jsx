@@ -1,6 +1,5 @@
 import React from "react";
 
-import Hero from "../Component/hero";
 import AboutIntro from "../Component/AboutIntro";
 import ProfileDetails from "../Component/ProfileDetails";
 import Activities from "../Component/Activities";
@@ -10,6 +9,8 @@ import Contact from "../Component/Contact";
 import Footer from "../Component/Footer";
 import Header from "../Component/Header";
 import Navbar from "../Component/Navbar";
+import HeroSection from "../Component/HeroSection";
+
 
 function Pages() {
   return (
@@ -21,7 +22,7 @@ function Pages() {
       <main>
         {/* Home */}
         <div id="home" className="scroll-mt-36">
-          <Hero />
+          <HeroSection/>
         </div>
 
         {/* Introduction */}

@@ -47,7 +47,7 @@ const features = [
   },
 ];
 
-function hero() {
+function HeroSection() {
   return (
     <section className="w-full bg-white">
 
@@ -105,4 +105,4 @@ function hero() {
   );
 }
 
-export default hero;
+export default HeroSection;
