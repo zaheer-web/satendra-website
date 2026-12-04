@@ -11,8 +11,8 @@ import {
 } from "lucide-react";
 
 // News Images
-import news1 from "../assets/hero-banner.png";
-import news2 from "../assets/hero-banner.png";
+import news1 from "../assets/a5.jpg";
+import news2 from "../assets/a6.jpg";
 
 const events = [
   {

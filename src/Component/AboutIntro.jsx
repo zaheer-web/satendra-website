@@ -1,6 +1,6 @@
 import React from "react";
 import { Quote, ArrowRight } from "lucide-react";
-import aboutImage from "../assets/hero-banner.png";
+import aboutImage from "../assets/aunty.jpeg";
 
 function AboutIntro() {
   return (
