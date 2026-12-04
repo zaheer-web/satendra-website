@@ -84,7 +84,7 @@ function Footer() {
       </div>
 
       {/* Footer Main */}
-      <div className="relative bg-gradient-to-br from-orange-700 via-orange-600 to-orange-800 text-white">
+      <div className="relative bg-[#EA580C] text-white">
 
         {/* Decorative Background */}
         <div className="absolute inset-0 overflow-hidden pointer-events-none">
